@@ -1,0 +1,6 @@
+{
+  "libraryVersion": "1.0.0",
+  "releaseDate": "2026-12-08",
+  "releaseNotes": "Initial SQuranTwi offline release with full 114 Surah & 30 Juz Quran metadata, Room database migrations, Media3 background playback, A-B repeat, lossless A-B audio extraction, offline download manager, listening history, and Ghanaian Mobile Money / card donation support. Administrator audio files added to app/src/main/assets/audio/ and listed below become immediately playable offline.",
+  "tracks": []
+}

@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">SQuranTwi</string>
+    <string name="tab_surahs">SURAHS</string>
+    <string name="tab_juz">JUZ\'</string>
+    <string name="tab_history">HISTORY</string>
+    <string name="search_hint">Search Quran, Juz, reciter…</string>
+    <string name="donate_message">Support the SQuranTwi project. Your generous contribution helps us continue making Quran translations and audio resources accessible to more people.</string>
+    <string name="contact_message">Have questions, suggestions, or feedback? Feel free to contact us.</string>
+    <string name="save_selected_audio">SAVE SELECTED AUDIO</string>
+    <string name="copy_number">COPY NUMBER</string>
+</resources>
